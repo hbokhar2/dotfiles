@@ -3,8 +3,8 @@ return {
 	hl.config({
 		xwayland = { force_zero_scaling = true, },
 		general = {
-			gaps_in  = 3,
-			gaps_out = 10,
+			gaps_in  = 4,
+			gaps_out = 8,
 			border_size = 2,
 			col = {
 				active_border   = { colors = {"rgba(8d8a17ee)", "rgba(BDBD4Dee)"}, angle = 45 },
